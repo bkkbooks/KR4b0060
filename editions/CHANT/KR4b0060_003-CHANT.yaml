@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4b0060/chant/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 附錄下列各詩據逯欽立輯本輯觀海詩善即誰為御我來無別心聊復寓茲興茲興將何詠韻補四照本苟不昧在昧理知瑩忽乘搏角勢超騰送崖上同上卑牧會善下智流心不爭借悟雖由外鑒至成銅鏡同上桓桓信無敵堂堂寧有前九鼎良易舉八荒安足吞韻補二靈圖白玉檢寶冊黃金題會昌其符合至德乃司契韻補四緣巖蔓芳杜迴崖掩綠蕙嘉禾挺皋蘇奇香發迷迭同上寶地恣憑陵神樂忽侵竊猛將窮舂擊勇夫貪搏噬同上燒山多詭怪蒼嶺復迢遰神芝曜七明山蒲含九節日軿若迴駕相待青雲際韻補五九沸翻成緩七輔良為切煙霞幸易親龜紐詎難稅同上客館動秋光仙臺起寒霧初學記十一
+  hash: sha256:492e9fb929b4cbfd3ed5c84ca21aae127f12195711d3efd6c53872e4cef694b4
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4b0060_CHANT_003-1a.1-h}
+metadata:
+  title: 王筠集二卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0060.xml
+hash: sha256:1075def29fe335297cba52854b7c5d01e32cf432acf4959229e2329b895027ee
